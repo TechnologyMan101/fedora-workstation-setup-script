@@ -4,7 +4,7 @@ Bash script to set up a fresh install of Fedora Workstation.
 
 # Documentation
 
-Version 5.45
+Version 5.46
 
 Supported Fedora Workstation Versions: 45
 
